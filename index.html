@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aura Throne: Будущее комфорта</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Space+Grotesk:wght@300;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#edeeef",
+                    "outline-variant": "#bfc8cd",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-variant": "#e1e3e4",
+                    "surface-bright": "#f8f9fa",
+                    "on-secondary-fixed-variant": "#334a57",
+                    "on-secondary-container": "#4f6674",
+                    "on-primary-fixed": "#001a41",
+                    "on-secondary": "#ffffff",
+                    "secondary": "#4b616f",
+                    "secondary-container": "#cbe3f4",
+                    "secondary-fixed-dim": "#b2cada",
+                    "tertiary": "#5d5f5f",
+                    "inverse-on-surface": "#f0f1f2",
+                    "on-primary-container": "#004ea7",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#d9dadb",
+                    "surface-container-low": "#f3f4f5",
+                    "on-background": "#191c1d",
+                    "on-primary": "#ffffff",
+                    "primary": "#005bc1",
+                    "on-error-container": "#93000a",
+                    "outline": "#6f787d",
+                    "on-secondary-fixed": "#051e2a",
+                    "background": "#f8f9fa",
+                    "on-primary-fixed-variant": "#004493",
+                    "primary-fixed-dim": "#adc6ff",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#505151",
+                    "surface": "#f8f9fa",
+                    "on-surface": "#191c1d",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "inverse-primary": "#adc6ff",
+                    "surface-tint": "#005bc1",
+                    "tertiary-fixed-dim": "#c6c6c6",
+                    "tertiary-container": "#c4c4c4",
+                    "tertiary-fixed": "#e2e2e2",
+                    "inverse-surface": "#2e3132",
+                    "surface-container-highest": "#e1e3e4",
+                    "surface-container-high": "#e7e8e9",
+                    "secondary-fixed": "#cee6f7",
+                    "primary-container": "#a9c4ff",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "primary-fixed": "#d8e2ff",
+                    "on-surface-variant": "#3f484c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #005bc1 0%, #a9c4ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #005bc1 0%, #a9c4ff 100%);
+        }
+        .ambient-shadow {
+            box-shadow: 0 20px 40px rgba(25, 28, 29, 0.04);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 backdrop-blur-xl bg-white/70">
+<div class="flex justify-between items-center px-8 h-20 max-w-7xl mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sky-700 text-3xl" data-icon="water_lux">water_lux</span>
+<span class="text-2xl font-bold tracking-tighter text-sky-700 font-headline">AURA THRONE</span>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-sky-700 font-bold border-b-2 border-sky-600 font-label text-sm tracking-widest uppercase" href="#">Главная</a>
+<a class="text-slate-500 hover:text-sky-600 transition-colors font-label text-sm tracking-widest uppercase" href="#">Технологии</a>
+<a class="text-slate-500 hover:text-sky-600 transition-colors font-label text-sm tracking-widest uppercase" href="#">Здоровье</a>
+<a class="text-slate-500 hover:text-sky-600 transition-colors font-label text-sm tracking-widest uppercase" href="#">Поддержка</a>
+</div>
+<button class="btn-gradient text-white px-6 py-2.5 rounded-full text-sm font-medium tracking-wide transition-all hover:scale-105">
+                Заказать
+            </button>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[795px] flex items-center overflow-hidden bg-surface-bright">
+<div class="max-w-7xl mx-auto px-8 w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="z-10">
+<span class="inline-block px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-container text-xs font-bold tracking-[0.2em] uppercase mb-6">
+                        Новый стандарт гигиены
+                    </span>
+<h1 class="font-headline text-6xl md:text-8xl font-bold tracking-tighter leading-[0.9] mb-8">
+                        Aura Throne:<br/>
+<span class="text-gradient">Будущее комфорта</span>
+</h1>
+<p class="text-lg text-on-surface-variant max-w-md mb-10 leading-relaxed">
+                        Клиническая точность встречается с абсолютной роскошью. Первый в мире интеллектуальный трон, который заботится о вашем здоровье.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="btn-gradient text-on-primary px-8 py-4 rounded-full font-semibold tracking-wide ambient-shadow hover:scale-105 transition-transform">
+                            Исследовать модель
+                        </button>
+<button class="bg-surface-container-highest px-8 py-4 rounded-full font-semibold tracking-wide hover:bg-surface-container-high transition-colors">
+                            Посмотреть видео
+                        </button>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-20 -right-20 w-[500px] h-[500px] bg-primary-container/20 rounded-full blur-3xl"></div>
+<img alt="Aura Throne smart toilet" class="relative z-10 w-full drop-shadow-2xl" data-alt="Ultra-modern white minimalist smart toilet with soft cyan ambient light underneath, placed in a luxury marble bathroom with soft daylight and silver accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcPRgHzsUvFhYrwXnaUbbCFYx5H2qHyDGNjHx88c3vlyMsKg9ulP-xhb4YdLTZp0O0ACzd5Gg8UdfjZfvsLw2PcYN1yBRh3ChJtABCt9KXLsLfIDAVuGHcHWy3_TijhX0IhregNCvxUrtcp2eM6llKK_3hHps0mfPN8rodrCv7gTNXdTKUSNQl8mVD9erTY63T3kDpNYxpcBhRTkghgSmIEE6flF-GbCk01hHYV1al8W0QcVwfktp000IjqqJxGz-ySNxC2H9FhIU"/>
+</div>
+</div>
+</section>
+<!-- Bento Grid Features -->
+<section class="py-24 bg-surface-container-low px-8">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="max-w-2xl">
+<h2 class="font-headline text-4xl md:text-5xl font-bold tracking-tight mb-4">Интеллект в каждой детали</h2>
+<p class="text-on-surface-variant">Технологии будущего, интегрированные в ваш ежедневный ритуал для достижения совершенной чистоты.</p>
+</div>
+<div class="text-right">
+<span class="text-5xl font-headline font-light text-primary/30">01 — 05</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Self-cleaning -->
+<div class="md:col-span-2 glass-card p-10 rounded-xl flex flex-col justify-between ambient-shadow border border-white/20">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary mb-6" data-icon="sanitizer">sanitizer</span>
+<h3 class="text-2xl font-bold mb-4 font-headline uppercase tracking-widest">Автоматическая стерилизация</h3>
+<p class="text-on-surface-variant max-w-sm">Система UV-C очистки уничтожает 99.9% бактерий после каждого использования, обеспечивая медицинский уровень чистоты.</p>
+</div>
+<div class="mt-8 flex items-center gap-4">
+<div class="h-1 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary w-3/4"></div>
+</div>
+<span class="text-xs font-bold text-primary">ACTIVE</span>
+</div>
+</div>
+<!-- Heated Seat -->
+<div class="bg-surface-container-lowest p-10 rounded-xl ambient-shadow">
+<span class="material-symbols-outlined text-4xl text-primary mb-6" data-icon="device_thermostat">device_thermostat</span>
+<h3 class="text-2xl font-bold mb-4 font-headline uppercase tracking-widest">Термо-комфорт</h3>
+<p class="text-on-surface-variant">Интеллектуальный подогрев сиденья с точностью до 0.5°C, адаптирующийся под ваши предпочтения.</p>
+</div>
+<!-- Ambient Lighting -->
+<div class="bg-surface-container-lowest p-10 rounded-xl ambient-shadow">
+<span class="material-symbols-outlined text-4xl text-primary mb-6" data-icon="light_mode">light_mode</span>
+<h3 class="text-2xl font-bold mb-4 font-headline uppercase tracking-widest">Атмосфера</h3>
+<p class="text-on-surface-variant">Мягкая адаптивная подсветка с миллионами оттенков для вашего ночного спокойствия.</p>
+</div>
+<!-- Voice Control & Health -->
+<div class="md:col-span-2 glass-card p-10 rounded-xl flex flex-col md:flex-row gap-8 items-center border border-white/20">
+<img alt="Health monitoring interface" class="w-full md:w-1/2 rounded-lg ambient-shadow" data-alt="Sleek digital interface showing health metrics like hydration and vitals in soft blue tones with futuristic gauges" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhEs0OjPMAcd96viBvEPbVBdFfUW4XSv9OK_ttRL2st8LWXYbMg7IyBnaA-OyWx938e4F20UKGPS6apFnEMQWi122yd6FPJ7Z971OEVJMJ1N7fp8QvrrqZR4VO2KuoCoiQVS2d9rxltar5h9HGEOyux0IqIwNMPXdZ7EffuA2zWYTLyvzOzj5Y1k5Vammx5JoTaYk1viCxQ9QfvfDpHxrJTEZqkbcU5VqZHtwR9mzhcdnHLYxDnv3-iijXUnEP0KeQ7bxtc57wWUY"/>
+<div>
+<h3 class="text-2xl font-bold mb-4 font-headline uppercase tracking-widest">Мониторинг здоровья</h3>
+<p class="text-on-surface-variant mb-6">Встроенные сенсоры проводят мгновенный анализ показателей организма, отправляя отчеты прямо в ваше приложение.</p>
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined" data-icon="settings_voice">settings_voice</span>
+<span class="font-semibold text-sm tracking-wide">Голосовое управление AI</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Showcase (Asymmetric) -->
+<section class="py-32 bg-surface overflow-hidden">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row items-center gap-20">
+<div class="w-full md:w-1/2 relative">
+<div class="absolute inset-0 bg-gradient-to-tr from-sky-100/50 to-transparent rounded-full blur-3xl"></div>
+<img alt="Aura Throne Detail" class="relative z-10 w-full rounded-2xl ambient-shadow scale-110 -rotate-3" data-alt="Macro close-up of a high-tech chrome bidet nozzle with water droplets and soft blue LED light reflecting off porcelain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASST4c9Xc8H0zt_LTK-4NqcDJTe7KYcGJhHT9U1kYstcj-Nbb54VIU1ENN7NoOdeArGPZsvypMaaHWNXeRapmDB8nbtjr7CZMocP90CXqiAIZsrMHOcmBclxkFVDdGGs54loqBltEQg_gKUy8gLv6x5DNv1dV_PraJXlB622xo046RUY9XiPyvzMguhsC_1AUsILSFkyQRIW5mCTlrvMfdn-rbVVOGuCa9rWm7JG8udjoPs6Ne5YD9TTMfi7vEK-qrNbcgPwnm6nw"/>
+</div>
+<div class="w-full md:w-1/2">
+<h2 class="font-headline text-5xl font-bold mb-8 leading-tight">Эстетика,<br/>которую вы заслужили</h2>
+<div class="space-y-12">
+<div class="flex gap-6">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="verified">verified</span>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-2">Безупречный материал</h4>
+<p class="text-on-surface-variant leading-relaxed">Нано-керамика с антибактериальным покрытием Silver-Ion обеспечивает долговечность и гигиеничность.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="eco">eco</span>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-2">Эко-эффективность</h4>
+<p class="text-on-surface-variant leading-relaxed">Интеллектуальная система смыва потребляет на 40% меньше воды, чем стандартные решения.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 px-8">
+<div class="max-w-5xl mx-auto glass-card rounded-[2rem] p-12 md:p-20 text-center relative overflow-hidden ambient-shadow border border-white/30">
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary to-primary-container"></div>
+<h2 class="font-headline text-4xl md:text-6xl font-bold mb-8 tracking-tight">Готовы к переменам?</h2>
+<p class="text-xl text-on-surface-variant mb-12 max-w-2xl mx-auto">Присоединяйтесь к числу владельцев Aura Throne и превратите вашу ванную комнату в личный SPA-центр.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="btn-gradient text-on-primary px-10 py-5 rounded-full font-bold text-lg shadow-xl hover:scale-105 transition-transform">
+                        Заказать сейчас
+                    </button>
+<button class="border border-outline-variant px-10 py-5 rounded-full font-bold text-lg hover:bg-surface-container-low transition-colors">
+                        Найти дилера
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-slate-900 w-full py-12 px-8">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-7xl mx-auto">
+<div class="flex flex-col gap-4 items-center md:items-start">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sky-600" data-icon="water_lux">water_lux</span>
+<span class="font-headline text-lg font-bold text-on-surface uppercase tracking-widest">Aura Throne</span>
+</div>
+<p class="text-slate-400 font-body text-sm tracking-wide">© 2029 Aura Throne. Clinical Luxury defined.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-slate-400 hover:text-sky-600 transition-colors font-body text-sm tracking-wide" href="#">Технологии</a>
+<a class="text-slate-400 hover:text-sky-600 transition-colors font-body text-sm tracking-wide" href="#">Здоровье</a>
+<a class="text-slate-400 hover:text-sky-600 transition-colors font-body text-sm tracking-wide" href="#">Поддержка</a>
+<a class="text-slate-400 hover:text-sky-600 transition-colors font-body text-sm tracking-wide" href="#">Приватность</a>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary" data-icon="public">public</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary" data-icon="chat">chat</span>
+</div>
+</div>
+</footer>
+</body></html>
